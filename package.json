@@ -1,5 +1,6 @@
 {
   "name": "react-template",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "private": true,
   "packageManager": "pnpm@12.18.0",
