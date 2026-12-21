@@ -1,5 +1,7 @@
 # React 模板
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 基于 Vite + React + TypeScript 的 SPA 起步模板，使用 [React Router](https://reactrouter.com/) 数据模式、Tailwind CSS、Zustand 和 Axios。
 
 ## 环境要求
